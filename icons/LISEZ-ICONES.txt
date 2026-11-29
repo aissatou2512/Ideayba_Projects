@@ -1,2 +1,0 @@
-Ajoutez ici les icônes du logo officiel (Ruban) :
-icon-192.png, icon-512.png, icon-512-maskable.png, apple-touch-icon.png
