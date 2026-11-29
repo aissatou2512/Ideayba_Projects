@@ -1,13 +1,13 @@
 {
-  "name": "IDEAYBA — Mon espace d'idées",
-  "short_name": "IDEAYBA",
+  "name": "Ideayba Projects",
+  "short_name": "Ideayba",
   "description": "Centraliser, organiser et développer mes idées, projets et business plans.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#FFF9F5",
-  "theme_color": "#800F2F",
+  "background_color": "#3F1D1D",
+  "theme_color": "#3F1D1D",
   "lang": "fr",
   "icons": [
     {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
